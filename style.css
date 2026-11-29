@@ -264,11 +264,11 @@ body {
 .product-container {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 25px;
+    gap: 29px;
 }
 
 .product {
-    background-color: white;
+    background-color: Dark teal;
     color: #05616b;
     padding: 0;
     border-radius: 25px;
