@@ -343,3 +343,16 @@ padding: 25px;
         padding: 8px;
     }
 }
+/* Small circular company logo */
+
+.company-header .company-logo {
+    width: 110px !important;
+    height: 110px !important;
+    max-width: 110px !important;
+    border-radius: 50% !important;
+    object-fit: contain !important;
+    object-position: center;
+    display: block;
+    margin: 10px auto !important;
+    flex-shrink: 0;
+}
