@@ -356,3 +356,22 @@ padding: 25px;
     margin: 10px auto !important;
     flex-shrink: 0;
 }
+/* Circular Jena company logo */
+.company-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.company-header .company-logo {
+    width: 110px !important;
+    height: 110px !important;
+    max-width: 110px !important;
+    border-radius: 50% !important;
+    object-fit: contain !important;
+    display: block;
+    margin: 15px auto !important;
+    flex-shrink: 0;
+}
