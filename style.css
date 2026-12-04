@@ -400,7 +400,7 @@ padding: 25px;
 .company-header .company-logo {
     display: block;
     width: 90%;
-    max-width: 100%;
+    max-width: 95%;
     height: 160px;
     object-fit: cover;
     object-position: center;
@@ -409,5 +409,5 @@ padding: 25px;
 
 .company-text {
     text-align: center;
-    padding: 0 10px;
+    padding: 5px;
 }
