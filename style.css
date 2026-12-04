@@ -375,7 +375,4 @@ padding: 25px;
     margin: 15px auto !important;
     flex-shrink: 0;
 }
-/* Change top section background to Pale Turquoise */
-.company-header {
-    background-color: #E0F7F5 !important;
-}
+
