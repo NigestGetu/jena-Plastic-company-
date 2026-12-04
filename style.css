@@ -389,3 +389,25 @@ padding: 25px;
         height: 90px;
     }
 }
+/* Full-width logo banner */
+.company-header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+}
+
+.company-header .company-logo {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 160px;
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+}
+
+.company-text {
+    text-align: center;
+    padding: 0 10px;
+}
