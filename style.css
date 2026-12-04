@@ -373,3 +373,19 @@ padding: 25px;
         font-size: 20px;
     }
 }
+/* Larger rectangular company logo */
+.company-header .company-logo {
+    width: 150px;
+    height: 105px;
+    max-width: 40%;
+    object-fit: contain;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .company-header .company-logo {
+        width: 115px;
+        height: 90px;
+    }
+}
