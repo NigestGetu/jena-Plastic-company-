@@ -378,14 +378,13 @@ padding: 25px;
 /* PRODUCT IMAGE SLIDER */
 
 .product-slider {
-    width: 90%;
+width: 90%;
     max-width: 450px;
     height: 220px;
     margin: 20px auto;
     overflow: hidden;
     background-color: transparent;
 }
-
 .slider-track {
     display: flex;
     width: 300%;
@@ -396,7 +395,7 @@ padding: 25px;
 .slider-track img {
     width: 33.333%;
     height: 100%;
-    object-fit: contain;
+    object-fit: cover;
     flex-shrink: 0;
 }
 
@@ -426,7 +425,7 @@ padding: 25px;
 
 @media (max-width: 768px) {
     .product-slider {
-        height: 190px;
+        height: 300px;
     }
 }
 
@@ -434,6 +433,6 @@ padding: 25px;
 
 @media (max-width: 480px) {
     .product-slider {
-        height: 160px;
+        height: 280px;
     }
 }
