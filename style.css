@@ -339,3 +339,37 @@ padding: 25px;
         max-width: 65%;
     }
 }
+/* Logo beside company name */
+.company-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.company-header .company-logo {
+    width: 110px;
+    max-width: 35%;
+    height: auto;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.company-text {
+    text-align: center;
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    .company-header {
+        gap: 8px;
+    }
+
+    .company-header .company-logo {
+        width: 90px;
+    }
+
+    .company-text h1 {
+        font-size: 20px;
+    }
+}
