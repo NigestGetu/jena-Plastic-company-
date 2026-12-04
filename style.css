@@ -1,4 +1,4 @@
-/* GENERAL STYLING */
+8/* GENERAL STYLING */
 
 * {
   margin: 0;
@@ -321,5 +321,21 @@ padding: 25px;
 @media (min-width: 1024px) {
     .products .product-container {
         grid-template-columns: repeat(3, 1fr);
+    }
+}
+/* Company Logo Size */
+.company-logo {
+    display: block;
+    width: 220px;
+    max-width: 80%;
+    height: auto;
+    margin: 0 auto 15px;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .company-logo {
+        width: 150px;
+        max-width: 65%;
     }
 }
