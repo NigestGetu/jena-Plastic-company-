@@ -399,8 +399,8 @@ padding: 25px;
 
 .company-header .company-logo {
     display: block;
-    width: 100%;
-    max-width: 100%;
+    width: 110%;
+    max-width: 110%;
     height: 160px;
     object-fit: cover;
     object-position: center;
