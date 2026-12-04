@@ -411,3 +411,40 @@ padding: 25px;
     text-align: center;
     padding: 5px;
 }
+/* Responsive website foundation */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .container {
+        width: 94%;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+    .container {
+        width: 96%;
+    }
+}
