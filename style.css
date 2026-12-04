@@ -393,12 +393,11 @@ width: 90%;
 }
 
 .slider-track img {
-    width: 33.333%;
+width: 33.333%;
     height: 100%;
     object-fit: cover;
     flex-shrink: 0;
 }
-
 /* AUTOMATIC SLIDING */
 
 @keyframes slideProducts {
@@ -433,6 +432,6 @@ width: 90%;
 
 @media (max-width: 480px) {
     .product-slider {
-        height: 280px;
+        height: 300px;
     }
 }
