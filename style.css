@@ -445,7 +445,7 @@ padding: 25px;
    MOBILE PHONES
 ================================= */
 
-@media (max-width: 480px) {
+@media (max-width: 580px) {
 
     .product-slider {
         height: 280px;
