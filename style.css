@@ -465,21 +465,3 @@ padding: 25px;
 
 }
 
-/* JENA WATER TANK BACKGROUND */
-
-.company-header {
-    position: relative;
-    isolation: isolate;
-}
-
-.company-header::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image: url("Images/tank-background.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    opacity: 0.5;
-    z-index: -1;
-}
